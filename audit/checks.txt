@@ -1,0 +1,8 @@
+blender -b --factory-startup --python-exit-code 1 -P portable_check.py -- ../validation-v11/BB-0546
+PASS SH010 ball error 0 azimuth -40.000001 objects 133 materials 13 cache True
+PASS SH020 ball error 0 azimuth 67.93979 objects 133 materials 13 cache True
+PASS SH030 ball error 0 azimuth 105.641628 objects 133 materials 13 cache True
+PASS SH040 ball error 0 azimuth -49.000001 objects 133 materials 13 cache True
+PASS SH050 ball error 0 azimuth 360.0 objects 133 materials 13 cache True
+PASS SH060 ball error 0 azimuth -29.000001 objects 133 materials 13 cache True
+PASS 7 projects / 1440 frames / 0 missing / 1442 relative references

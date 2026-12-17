@@ -1,0 +1,130 @@
+{
+  "SH010": {
+    "filepath": "SH010.blend",
+    "frames": 240,
+    "cache_baked": true,
+    "ball_max_coordinate_error": 0.0,
+    "start": [
+      0.0,
+      4.21999979019165,
+      0.8138496279716492
+    ],
+    "end": [
+      0.0003666542761493474,
+      1.3730056285858154,
+      0.7026890516281128
+    ],
+    "camera_sweep": -40.000001048640854,
+    "rig_bones": 10,
+    "missing_files": 0,
+    "intersection_frames": {}
+  },
+  "SH020": {
+    "filepath": "SH020.blend",
+    "frames": 240,
+    "cache_baked": true,
+    "ball_max_coordinate_error": 0.0,
+    "start": [
+      0.0,
+      1.3969999551773071,
+      0.7036967873573303
+    ],
+    "end": [
+      -0.00011010719754267484,
+      1.3730055093765259,
+      0.7026889324188232
+    ],
+    "camera_sweep": 67.93978981416669,
+    "rig_bones": 10,
+    "missing_files": 0,
+    "intersection_frames": {},
+    "editing_reopened": true
+  },
+  "SH030": {
+    "filepath": "SH030.blend",
+    "frames": 240,
+    "cache_baked": true,
+    "ball_max_coordinate_error": 0.0,
+    "start": [
+      0.0,
+      1.3969999551773071,
+      0.7036967873573303
+    ],
+    "end": [
+      -0.00011010719754267484,
+      1.3730055093765259,
+      0.7026889324188232
+    ],
+    "camera_sweep": 105.6416275747265,
+    "rig_bones": 10,
+    "missing_files": 0,
+    "intersection_frames": {}
+  },
+  "SH040": {
+    "filepath": "SH040.blend",
+    "frames": 240,
+    "cache_baked": true,
+    "ball_max_coordinate_error": 0.0,
+    "start": [
+      0.0,
+      1.3969999551773071,
+      0.7036967873573303
+    ],
+    "end": [
+      -0.00011010719754267484,
+      1.3730055093765259,
+      0.7026889324188232
+    ],
+    "camera_sweep": -49.00000078544022,
+    "rig_bones": 10,
+    "missing_files": 0,
+    "intersection_frames": {}
+  },
+  "SH050": {
+    "filepath": "SH050.blend",
+    "frames": 240,
+    "cache_baked": true,
+    "ball_max_coordinate_error": 0.0,
+    "start": [
+      0.0,
+      1.3969999551773071,
+      0.7036967873573303
+    ],
+    "end": [
+      -0.00011010719754267484,
+      1.3730055093765259,
+      0.7026889324188232
+    ],
+    "camera_sweep": 359.99999999999994,
+    "rig_bones": 10,
+    "missing_files": 0,
+    "intersection_frames": {}
+  },
+  "SH060": {
+    "filepath": "SH060.blend",
+    "frames": 240,
+    "cache_baked": true,
+    "ball_max_coordinate_error": 0.0,
+    "start": [
+      0.0,
+      1.3969999551773071,
+      0.7036967873573303
+    ],
+    "end": [
+      0.00018028286285698414,
+      -2.751192331314087,
+      0.5417637228965759
+    ],
+    "camera_sweep": -29.000000708532156,
+    "rig_bones": 10,
+    "missing_files": 0,
+    "intersection_frames": {},
+    "cross_frame": 108,
+    "moved_catcher_new_end": [
+      0.00020933336054440588,
+      -2.256969928741455,
+      0.561048150062561
+    ],
+    "stop_difference": 0.49422240257263184
+  }
+}
