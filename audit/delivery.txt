@@ -1,0 +1,32 @@
+BB-0546 / 1.1 / Blender 4.5.3 LTS / 2026-12-18
+Local reconstruction in a fresh folder on the production PC using the published core and local SHA-256 matched volumes.
+PASS 1506 files / 146 downloads / 1440 frames
+PASS SH010 ball error 0 azimuth -40.000001 objects 133 materials 13 cache True
+PASS SH020 ball error 0 azimuth 67.93979 objects 133 materials 13 cache True
+PASS SH030 ball error 0 azimuth 105.641628 objects 133 materials 13 cache True
+PASS SH040 ball error 0 azimuth -49.000001 objects 133 materials 13 cache True
+PASS SH050 ball error 0 azimuth 360.0 objects 133 materials 13 cache True
+PASS SH060 ball error 0 azimuth -29.000001 objects 133 materials 13 cache True
+PASS 7 projects / 1440 frames / 0 missing / 1442 relative references
+PASS SH010 camera key and paint roughness saved and reopened, render settings, focal length and sweep checked
+PASS SH020 camera key and paint roughness saved and reopened, render settings, focal length and sweep checked
+PASS SH030 camera key and paint roughness saved and reopened, render settings, focal length and sweep checked
+PASS SH040 camera key and paint roughness saved and reopened, render settings, focal length and sweep checked
+PASS SH050 camera key and paint roughness saved and reopened, render settings, focal length and sweep checked
+PASS SH060 camera key and paint roughness saved and reopened, render settings, focal length and sweep checked
+PASS assembly, all six strips in order, all 1440 frame names and audio timing
+PASS independent pilot, 240 cached positions
+PASS directories 8 / manifest 1506 entries / rights digests 10
+PASS decode Little_Span_60s_1080p24.mp4 Duration: 00:01:00.00, start: 0.000000, bitrate: 6134 kb/s
+PASS decode Little_Span_60s_review.mp4 Duration: 00:01:00.00, start: 0.000000, bitrate: 1227 kb/s
+PASS decode SH010_review.mp4 Duration: 00:00:10.00, start: 0.000000, bitrate: 1422 kb/s
+PASS decode SH020_review.mp4 Duration: 00:00:10.00, start: 0.000000, bitrate: 1570 kb/s
+PASS decode SH030_review.mp4 Duration: 00:00:10.00, start: 0.000000, bitrate: 1732 kb/s
+PASS decode SH040_review.mp4 Duration: 00:00:10.00, start: 0.000000, bitrate: 1450 kb/s
+PASS decode SH050_review.mp4 Duration: 00:00:10.00, start: 0.000000, bitrate: 2068 kb/s
+PASS decode SH060_review.mp4 Duration: 00:00:10.00, start: 0.000000, bitrate: 1386 kb/s
+PASS 1440 RGB16 PNG files decoded, 18 reference frames match
+All frames vs master, worst 32x18 luma MAE 5.640625 frame 848
+PASS all media
+PASS 152 GitHub assets checked by size, SHA-256 and anonymous prefix. Core ZIP downloaded in full.
+82bdea37f92da4442069a6296924336605b7a96daf1f1911a693a38d685ad2f2  Little_Span_Core_v1_1.zip

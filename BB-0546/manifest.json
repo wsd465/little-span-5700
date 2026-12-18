@@ -22,7 +22,7 @@
   "shotlist": "shotlist.csv",
   "cache": "Rigid body point caches are embedded in each shot. Position logs in 03_cache.",
   "rights": {
-    "status": "Confirmed by delivery party for this order customer and agreed use, limited to rights the delivery party can grant.",
+    "status": "Effective upon confirmation by the delivery party and formal submission for order 5700. Limited to the agreed use by this customer and rights the delivery party can grant.",
     "provenance": "02_assets/创作与权属说明.md",
     "bom": "02_assets/BOM.csv",
     "attachment": "02_assets/权属与授权附件.md",
@@ -77,8 +77,8 @@
     },
     {
       "path": "02_assets/权属与授权附件.md",
-      "bytes": 2330,
-      "sha256": "8c4de7b1ca64281f96c2d72519d4657ad65a6effeed203a8b97c6d91eebf4c92"
+      "bytes": 2347,
+      "sha256": "bb5f1d104d31cd32d024ed9f2782ce75fe287810ffeccf2a80a47b068d1f06ee"
     },
     {
       "path": "03_cache/SH010.json",
@@ -7560,5 +7560,14 @@
       "bytes": 2527,
       "sha256": "f1a19eae5afa0236c18c0fcdfa77657c20c52453d68092718f0a9a70ce35c5d4"
     }
+  ],
+  "post_production": "Blender 4.5.3 LTS Video Sequencer. FFmpeg encoded the same PNG sequences and stereo WAV as H.264/AAC. No external compositing project or plug-ins.",
+  "shot_projects": [
+    "01_project/SH010.blend",
+    "01_project/SH020.blend",
+    "01_project/SH030.blend",
+    "01_project/SH040.blend",
+    "01_project/SH050.blend",
+    "01_project/SH060.blend"
   ]
 }

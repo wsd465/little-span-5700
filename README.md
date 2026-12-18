@@ -14,9 +14,11 @@
 
 ## 完整恢复
 
-分卷正在上传，待本页确认完成后再运行完整恢复。[发布页](https://github.com/wsd465/little-span-5700/releases/tag/BB0546-v1)提供 144 个独立图序 ZIP、同机位对照包和 1080p 成片。下载总量约 11.86 GB，建议预留 35 GB 空间。每个图序包含连续 10 帧，原始 16 位 PNG 保持不变。
+请使用本页工程包或固定版本仓库 ZIP。发布页底部自动生成的 Source code 指向早期版本，缺少工程文件。
 
-下载并解压仓库 ZIP，在包含 restore.py 的目录运行以下命令。使用 Python 3.11 或更高版本，无需安装第三方依赖。重新执行可跳过已取齐且校验正确的分卷。
+146 个恢复文件已逐项核对大小及 SHA-256。[发布页](https://github.com/wsd465/little-span-5700/releases/tag/BB0546-v1)提供 144 个独立图序 ZIP、同机位对照包和 1080p 成片。下载总量约 11.86 GB，建议预留 35 GB 空间。每个图序包含连续 10 帧，原始 16 位 PNG 保持不变。
+
+下载并解压[工程包](https://github.com/wsd465/little-span-5700/releases/download/BB0546-v1/Little_Span_Core_v1_1.zip)或当前主分支 ZIP，在包含 restore.py 的目录运行以下命令。使用 Python 3.11 或更高版本，无需安装第三方依赖。重新执行可跳过已取齐且校验正确的分卷。
 
     python restore.py ./restored
 
@@ -32,4 +34,4 @@
 
 制作端已用本地分卷在同机新目录复验。[恢复记录](audit/restore.txt)　·　[七份工程重开记录](audit/checks.txt)　·　[分卷摘要](Volumes.sha256)　·　[素材清单](BB-0546/02_assets/BOM.csv)
 
-公开下载用于项目交付与核验。本项目仅授权本订单客户按约定用途使用。
+公开下载供核验，授权范围与生效条件见项目附件。
